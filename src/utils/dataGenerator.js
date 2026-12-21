@@ -114,7 +114,7 @@ export const generateRandomData = () => {
   };
 
   const termCourses = generateCourses(selectedMajor.prefix, "Fall 2026");
-  const springCourses = generateCourses(selectedMajor.prefix, "Spring 2025");
+  const springCourses = generateCourses(selectedMajor.prefix, "Spring 2027");
 
   // Calculate GPA logic
   const calculateTermStats = (courses) => {
