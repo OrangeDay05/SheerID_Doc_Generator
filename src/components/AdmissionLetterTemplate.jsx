@@ -80,7 +80,7 @@ const AdmissionLetterTemplate = forwardRef(({ data }, ref) => {
             </div>
 
             <p style={{ marginBottom: '20px', textIndent: '2em' }}>
-                Your program is expected to commence in <strong>August 2024</strong>. Please report to the International Student Office upon arrival to finalize your registration.
+                Your program is expected to commence in <strong>August 2026</strong>. Please report to the International Student Office upon arrival to finalize your registration.
                 This offer is contingent upon the verification of your final official transcripts and other required documents.
             </p>
             <p style={{ marginBottom: '20px' }}>

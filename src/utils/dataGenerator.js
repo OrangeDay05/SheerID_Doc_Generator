@@ -113,7 +113,7 @@ export const generateRandomData = () => {
     });
   };
 
-  const termCourses = generateCourses(selectedMajor.prefix, "Fall 2024");
+  const termCourses = generateCourses(selectedMajor.prefix, "Fall 2026");
   const springCourses = generateCourses(selectedMajor.prefix, "Spring 2025");
 
   // Calculate GPA logic
@@ -184,7 +184,7 @@ export const generateRandomData = () => {
     studentID: `${faker.string.numeric(6)}-${faker.string.numeric(4)}`,
     passportNumber: faker.string.alphanumeric(9).toUpperCase(), // Added passport
     address: `${faker.location.streetAddress()}, ${faker.location.city()}, ${faker.location.state()}`,
-    term: "Fall 2024", 
+    term: "Fall 2026", 
     major: selectedMajor.name, 
     program: selectedMajor.program,
     college: selectedMajor.college,
